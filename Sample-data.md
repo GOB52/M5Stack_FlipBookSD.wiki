@@ -1,0 +1,8 @@
+### Sample data
+
+SINTEL (Trailer)
+[Creative Commons Attribution 3.0](http://creativecommons.org/licenses/by/3.0/)  
+© copyright Blender Foundation | [www.sintel.org](https://www.sintel.org)  
+The data format is modified for playback.
+
+[sample_data.zip](https://github.com/GOB52/M5Stack_FlipBookSD/files/11523705/sample_data.zip)
