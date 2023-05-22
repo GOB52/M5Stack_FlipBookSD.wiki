@@ -7,6 +7,5 @@ The data format is modified for playback.
 
 [sample_data.zip](https://github.com/GOB52/M5Stack_FlipBookSD/files/11523705/sample_data.zip)
 
-[sample_data_hq.zip](https://github.com/GOB52/M5Stack_FlipBookSD/files/11524889/sample_data_hq.zip)
-
+[sample_data_002.zip](https://github.com/GOB52/M5Stack_FlipBookSD/files/11531987/sample_data_002.zip)
 
